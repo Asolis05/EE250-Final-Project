@@ -1,0 +1,5 @@
+requests
+vaderSentiment
+flask
+flask-cors
+
